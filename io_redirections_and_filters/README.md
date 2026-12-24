@@ -10,3 +10,4 @@
 - `7-file`: Creates a file with special characters containing "Best School".
 - `7-file`: Creates a file with special characters containing "Best School".
 - `8-cwd_state`: Saves the output of ls -la into ls_cwd_content.
+- `9-duplicate_last_line`: Duplicates the last line of the file iacta.
