@@ -9,3 +9,4 @@
 - `6-third_line`: Displays the third line of the file iacta.
 - `7-file`: Creates a file with special characters containing "Best School".
 - `7-file`: Creates a file with special characters containing "Best School".
+- `8-cwd_state`: Saves the output of ls -la into ls_cwd_content.
