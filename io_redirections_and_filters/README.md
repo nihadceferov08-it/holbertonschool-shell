@@ -23,3 +23,4 @@
 - `19-AZ`: Replaces all 'A' characters with 'Z' and 'c' with 'e' from stdin.
 - `20-hiago`: Removes all 'c' and 'C' letters from stdin.
 - `21-reverse`: Reverses each line of its input.
+- `22-users_and_homes`: Displays all users and their home directories from /etc/passwd, sorted by user.
