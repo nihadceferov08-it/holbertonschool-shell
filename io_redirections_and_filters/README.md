@@ -17,3 +17,4 @@
 - `13-unique`: Prints sorted words from stdin that appear exactly once.
 - `14-findthatword`: Displays lines containing "root" from /etc/passwd.
 - `15-countthatword`: Counts the number of lines containing "bin" in /etc/passwd.
+- `16-whatsnext`: Displays lines containing "root" and 3 lines after them in /etc/passwd.
